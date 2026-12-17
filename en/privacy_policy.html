@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Smart SMS Gateway</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; line-height: 1.65; max-width: 820px; margin: 40px auto; padding: 0 20px; color: #1e293b; }
+    h1, h2 { color: #0f172a; }
+    h1 { border-bottom: 2px solid #e2e8f0; padding-bottom: 10px; }
+    .meta { color: #64748b; font-size: 0.95rem; margin-bottom: 24px; }
+    ul { padding-left: 20px; }
+    code { background: #f1f5f9; padding: 2px 6px; border-radius: 4px; }
+  </style>
+</head>
+<body>
+  <h1>Privacy Policy — Smart SMS Gateway</h1>
+  <p class="meta">Package: <code>com.nicestudio.smsforwarder</code> · Effective Date: December 14, 2026 · Contact: <a href="mailto:nsoftt@gmail.com">nsoftt@gmail.com</a></p>
+
+  <h2>1. Overview</h2>
+  <p>Smart SMS Gateway is an automation utility that forwards incoming SMS messages, phone call events, and selected app notifications to destinations explicitly configured by you (your Telegram account via the companion bot, or your own SMTP email server).</p>
+
+  <h2>2. Data Accessed and Why</h2>
+  <p>Depending on the features and permissions you choose to grant, the app accesses:</p>
+  <ul>
+    <li><strong>SMS Messages (<code>RECEIVE_SMS</code>, <code>READ_SMS</code>, <code>SEND_SMS</code>):</strong> Used only when SMS forwarding or the local Wi-Fi Web Console is enabled, to read incoming SMS messages for forwarding, display SMS threads in your local Web Console, or send replies you initiate.</li>
+    <li><strong>Phone State &amp; Call Logs (<code>READ_PHONE_STATE</code>, <code>READ_CALL_LOG</code>):</strong> Used only when Call forwarding is enabled, to detect incoming, outgoing, and missed calls and identify the phone number.</li>
+    <li><strong>Contacts (<code>READ_CONTACTS</code>):</strong> Optional. Used locally to resolve phone numbers to contact display names in logs, custom rules, and forwarded messages.</li>
+    <li><strong>App Notifications (<code>NotificationListenerService</code>):</strong> Used only when App Notification forwarding is enabled, to forward notifications from apps you explicitly select.</li>
+  </ul>
+
+  <h2>3. How Data Is Transmitted and Stored</h2>
+  <ul>
+    <li><strong>Forwarding Destinations:</strong> Forwarded messages are transmitted only to the Telegram Unique ID (via the Smart SMS Gateway HTTPS relay server) or the SMTP email server credentials that you configure in Settings.</li>
+    <li><strong>Local Storage:</strong> Configuration settings, custom rules, SMTP credentials, and recent forwarding logs (up to 1,000 entries) are stored locally on your device. Android cloud Auto Backup is disabled (<code>android:allowBackup="false"</code>).</li>
+    <li><strong>Local Wi-Fi Web Console:</strong> When you manually start the Web Console, it serves data solely over your local Wi-Fi network protected by a 6-character access code.</li>
+  </ul>
+
+  <h2>4. Diagnostics &amp; Third-Party Services</h2>
+  <p>The app uses <strong>Firebase Analytics</strong> and <strong>Firebase Crashlytics</strong> (Google LLC) to collect anonymized crash reports, device diagnostics, and basic usage events to maintain app stability. We do not sell your personal data or display third-party advertisements.</p>
+
+  <h2>5. Data Deletion &amp; Control</h2>
+  <p>You can clear all local forwarding logs and statistics at any time inside the app (Logs → Clear All Logs), revoke any permission in Android Settings, or uninstall the app to remove all locally stored data. To request deletion of your Telegram bot <code>unique_id</code> or submitted feedback from the relay server, email <a href="mailto:nsoftt@gmail.com">nsoftt@gmail.com</a>.</p>
+</body>
+</html>
